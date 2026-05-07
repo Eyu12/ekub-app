@@ -140,7 +140,7 @@ with st.sidebar:
 
     st.markdown("---")
     st.markdown("### ℹ️ About")
-    st.info("Built with ❤️ for\nEthiopian communities\nby Eyayaw Zewdu")
+    st.info("Built with ❤️ for\nEthiopian communities\nby Eya Zewdu")
 
 # ═══════════════════════════════════════
 # HOME PAGE
